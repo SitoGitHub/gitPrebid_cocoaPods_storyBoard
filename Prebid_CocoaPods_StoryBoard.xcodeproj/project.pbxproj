@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6C5D5FAC2EBA2171004ED32C /* VeonPrebidMobile in Frameworks */ = {isa = PBXBuildFile; productRef = 6C5D5FAB2EBA2171004ED32C /* VeonPrebidMobile */; };
+		6C5D5FAE2EBA2171004ED32C /* VeonPrebidMobileAdMobAdapters in Frameworks */ = {isa = PBXBuildFile; productRef = 6C5D5FAD2EBA2171004ED32C /* VeonPrebidMobileAdMobAdapters */; };
+		6C5D5FB02EBA2171004ED32C /* VeonPrebidMobileGAMEventHandlers in Frameworks */ = {isa = PBXBuildFile; productRef = 6C5D5FAF2EBA2171004ED32C /* VeonPrebidMobileGAMEventHandlers */; };
+		6C5D5FB22EBA2171004ED32C /* VeonPrebidMobileMAXAdapters in Frameworks */ = {isa = PBXBuildFile; productRef = 6C5D5FB12EBA2171004ED32C /* VeonPrebidMobileMAXAdapters */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9FEC11822DAC1734006027F8 /* Prebid_CocoaPods_StoryBoard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Prebid_CocoaPods_StoryBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6C5D5FAE2EBA2171004ED32C /* VeonPrebidMobileAdMobAdapters in Frameworks */,
+				6C5D5FB02EBA2171004ED32C /* VeonPrebidMobileGAMEventHandlers in Frameworks */,
+				6C5D5FAC2EBA2171004ED32C /* VeonPrebidMobile in Frameworks */,
+				6C5D5FB22EBA2171004ED32C /* VeonPrebidMobileMAXAdapters in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,6 +58,7 @@
 			children = (
 				9FEC11842DAC1734006027F8 /* Prebid_CocoaPods_StoryBoard */,
 				9FEC11832DAC1734006027F8 /* Products */,
+				DCCE893D9079245C32471266 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -56,6 +68,13 @@
 				9FEC11822DAC1734006027F8 /* Prebid_CocoaPods_StoryBoard.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		DCCE893D9079245C32471266 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -77,8 +96,6 @@
 				9FEC11842DAC1734006027F8 /* Prebid_CocoaPods_StoryBoard */,
 			);
 			name = Prebid_CocoaPods_StoryBoard;
-			packageProductDependencies = (
-			);
 			productName = Prebid_CocoaPods_StoryBoard;
 			productReference = 9FEC11822DAC1734006027F8 /* Prebid_CocoaPods_StoryBoard.app */;
 			productType = "com.apple.product-type.application";
@@ -107,6 +124,9 @@
 			);
 			mainGroup = 9FEC11792DAC1734006027F8;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6C5D5FAA2EBA2171004ED32C /* XCRemoteSwiftPackageReference "prebid-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9FEC11832DAC1734006027F8 /* Products */;
 			projectDirPath = "";
@@ -146,6 +166,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8CNZP6M7A2;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Prebid_CocoaPods_StoryBoard/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -153,12 +174,13 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "AG.Prebid-CocoaPods-StoryBoard";
+				PRODUCT_BUNDLE_IDENTIFIER = kz.beeline.odp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -174,6 +196,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8CNZP6M7A2;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Prebid_CocoaPods_StoryBoard/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -181,12 +204,13 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "AG.Prebid-CocoaPods-StoryBoard";
+				PRODUCT_BUNDLE_IDENTIFIER = kz.beeline.odp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -337,6 +361,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6C5D5FAA2EBA2171004ED32C /* XCRemoteSwiftPackageReference "prebid-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:veonadtech/prebid-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.0.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6C5D5FAB2EBA2171004ED32C /* VeonPrebidMobile */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C5D5FAA2EBA2171004ED32C /* XCRemoteSwiftPackageReference "prebid-ios-sdk" */;
+			productName = VeonPrebidMobile;
+		};
+		6C5D5FAD2EBA2171004ED32C /* VeonPrebidMobileAdMobAdapters */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C5D5FAA2EBA2171004ED32C /* XCRemoteSwiftPackageReference "prebid-ios-sdk" */;
+			productName = VeonPrebidMobileAdMobAdapters;
+		};
+		6C5D5FAF2EBA2171004ED32C /* VeonPrebidMobileGAMEventHandlers */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C5D5FAA2EBA2171004ED32C /* XCRemoteSwiftPackageReference "prebid-ios-sdk" */;
+			productName = VeonPrebidMobileGAMEventHandlers;
+		};
+		6C5D5FB12EBA2171004ED32C /* VeonPrebidMobileMAXAdapters */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C5D5FAA2EBA2171004ED32C /* XCRemoteSwiftPackageReference "prebid-ios-sdk" */;
+			productName = VeonPrebidMobileMAXAdapters;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9FEC117A2DAC1734006027F8 /* Project object */;
 }

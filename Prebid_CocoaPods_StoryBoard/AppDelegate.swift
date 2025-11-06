@@ -6,14 +6,59 @@
 //
 
 import UIKit
+import GoogleMobileAds
+import PrebidMobile
+
+//import VeonPrebidMobileGAMEventHandlers
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
+    // MARK: Constants
 
+    private enum Constant {
+        
+        static let prebidServerUrl = "https://prebid.kazdsp.com/openrtb2/auction"
+     //   static let prebidServerUrl = "https://prebid-01.veonadx.com/openrtb2/auction"
+        
+    }
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        // Override point for customization after application launch.
+        // Set account id and custom Prebid server URL
+     //   Prebid.shared.prebidServerAccountId = "com.olsoft.mats.prod"
+//        Prebid.shared.prebidServerAccountId = "uz.beeline.odp"
+        Prebid.shared.prebidServerAccountId = "kz.beeline.odp"
+//        Prebid.shared.prebidServerAccountId = "com.banglalink.toffee"
+      //  Prebid.shared.prebidServerAccountId = "test"// Replace BUNDLE_ID with your app's Bundle ID.
+        Prebid.shared.logLevel = .debug
+        
+        // Initialize Prebid SDK
+        do {
+            try Prebid.initializeSDK(serverURL: Constant.prebidServerUrl,
+                                     gadMobileAdsVersion: string(for: MobileAds.shared.versionNumber)) { status, error in
+                
+                switch status {
+                case .succeeded:
+                    print("Prebid SDK successfully initialized")
+                    Prebid.shared.timeoutMillis = 3000
+                case .failed:
+                    if let error = error {
+                        print("An error occurred during Prebid SDK initialization: \(error.localizedDescription)")
+                    }
+                default:
+                    break
+                }
+            }
+        } catch {
+            print("Failed to start Prebid SDK: \(error.localizedDescription)")
+        }
+        MobileAds.shared.start()
+        
+        
+      //  AdMobUtils.initializeGAD()
+    //    GAMUtils.shared.initializeGAM()
+        
+        
         return true
     }
 

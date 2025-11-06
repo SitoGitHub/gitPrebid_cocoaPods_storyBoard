@@ -1,24 +1,177 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Prebid_CocoaPods_StoryBoard" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nrA-gg-wMn" userLabel="Interstitial">
+                                <rect key="frame" x="118.33333333333333" y="123" width="156.66666666666669" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="0jU-Db-Avy"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Prebid Interstitial "/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="roundCorner">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="showInterstitialButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Iqp-2B-EVk"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RxO-9E-nuu" userLabel="Interstitial">
+                                <rect key="frame" x="126.33333333333333" y="186.33333333333334" width="140.66666666666669" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="Yks-dk-7Ul"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="GAM Interstitial"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="roundCorner">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="GAMInterstitialPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="XIJ-F9-14a"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="LZs-hP-W6g" userLabel="Simple Banner">
+                                <rect key="frame" x="129.66666666666666" y="313.33333333333331" width="133.99999999999997" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="jdT-GF-AJo"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Simple Banner"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius = ">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="showSimpleBunnerButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="JNd-op-2jA"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="epD-Is-bXb" userLabel="Simple Banner">
+                                <rect key="frame" x="109.66666666666669" y="459.33333333333331" width="174" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="RPi-wD-Nqs"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Simple Gam Banner"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius = ">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="showGamSimpleBanner:" destination="BYZ-38-t0r" eventType="touchUpInside" id="c4E-Q6-JNR"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gXA-Re-qfA" userLabel="Interstitial">
+                                <rect key="frame" x="83" y="248.33333333333337" width="227" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="TMp-dx-UsQ"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="GAM and Prebid Interstitial"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="roundCorner">
+                                        <integer key="value" value="12"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="GAMandPrebidInterstitialPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="t1W-py-tke"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Jk-QO-ebd" userLabel="Simple Banner">
+                                <rect key="frame" x="122.33333333333333" y="381.33333333333331" width="148.33333333333337" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="lbr-Cx-Vap"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Rewarded Video"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius = ">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="RewardedVideoPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="QFh-Lk-NEd"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cKy-pO-TfT" userLabel="Simple Banner">
+                                <rect key="frame" x="164.66666666666666" y="539" width="64" height="43"/>
+                                <color key="backgroundColor" systemColor="systemGray6Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="43" id="0zu-OB-rhL"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Clear"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius = ">
+                                        <integer key="value" value="24"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                                <connections>
+                                    <action selector="clearButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="S3z-Tt-FYM"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="nrA-gg-wMn" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="3nb-yC-NPv"/>
+                            <constraint firstItem="epD-Is-bXb" firstAttribute="centerX" secondItem="8Jk-QO-ebd" secondAttribute="centerX" id="95C-PG-bK2"/>
+                            <constraint firstItem="cKy-pO-TfT" firstAttribute="centerX" secondItem="epD-Is-bXb" secondAttribute="centerX" id="J31-Zg-IvY"/>
+                            <constraint firstItem="LZs-hP-W6g" firstAttribute="top" secondItem="gXA-Re-qfA" secondAttribute="bottom" constant="22" id="MU0-Fs-AaP"/>
+                            <constraint firstItem="gXA-Re-qfA" firstAttribute="top" secondItem="RxO-9E-nuu" secondAttribute="bottom" constant="19" id="QdH-68-ZVc"/>
+                            <constraint firstItem="nrA-gg-wMn" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="5" id="RUA-td-9TJ"/>
+                            <constraint firstItem="gXA-Re-qfA" firstAttribute="centerX" secondItem="nrA-gg-wMn" secondAttribute="centerX" id="Yjk-44-4Pa"/>
+                            <constraint firstItem="RxO-9E-nuu" firstAttribute="centerX" secondItem="nrA-gg-wMn" secondAttribute="centerX" id="em5-t9-TNI"/>
+                            <constraint firstItem="LZs-hP-W6g" firstAttribute="centerX" secondItem="nrA-gg-wMn" secondAttribute="centerX" id="fBs-KW-K9X"/>
+                            <constraint firstItem="cKy-pO-TfT" firstAttribute="top" secondItem="epD-Is-bXb" secondAttribute="bottom" constant="36.666666666666686" id="fRW-7B-7Fo"/>
+                            <constraint firstItem="RxO-9E-nuu" firstAttribute="top" secondItem="nrA-gg-wMn" secondAttribute="bottom" constant="20.333333333333314" id="nJl-V2-LKG"/>
+                            <constraint firstItem="8Jk-QO-ebd" firstAttribute="centerX" secondItem="LZs-hP-W6g" secondAttribute="centerX" id="rTV-N3-3Pf"/>
+                            <constraint firstItem="epD-Is-bXb" firstAttribute="top" secondItem="8Jk-QO-ebd" secondAttribute="bottom" constant="35" id="rUt-1L-Vw0"/>
+                            <constraint firstItem="8Jk-QO-ebd" firstAttribute="top" secondItem="LZs-hP-W6g" secondAttribute="bottom" constant="25" id="s8M-kx-ptC"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="GAMAndPrebidInterstitial" destination="gXA-Re-qfA" id="7mG-Lc-QiZ"/>
+                        <outlet property="GAMInterstitial" destination="RxO-9E-nuu" id="x2C-1z-3ox"/>
+                        <outlet property="showInterstationButton" destination="nrA-gg-wMn" id="Q4q-JV-Bv2"/>
+                        <outlet property="showRewardedVideoButton" destination="8Jk-QO-ebd" id="63M-LW-IVx"/>
+                        <outlet property="showSimpleBunnerButton" destination="LZs-hP-W6g" id="RHQ-xH-S2x"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="115" y="-2"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemGray6Color">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>
